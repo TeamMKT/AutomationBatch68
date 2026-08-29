@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Smoke Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Testing on Chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="amazon.AB67.TC2_LoginToAmazonAndLogout">
+        <methods>
+          <include name="withValidCredentailsandLogout"/>
+          <include name="quitOfBrowser"/>
+          <include name="launchOfBrowser"/>
+        </methods>
+      </class> <!-- amazon.AB67.TC2_LoginToAmazonAndLogout -->
+      <class name="amazon.AB67.TC1_LoginToAmazon">
+        <methods>
+          <include name="withValidCredentails"/>
+          <include name="quitOfBrowser"/>
+          <include name="launchOfBrowser"/>
+        </methods>
+      </class> <!-- amazon.AB67.TC1_LoginToAmazon -->
+    </classes>
+  </test> <!-- Testing on Chrome(failed) -->
+</suite> <!-- Failed suite [Smoke Suite] -->
